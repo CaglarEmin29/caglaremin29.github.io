@@ -1,0 +1,24 @@
+# PixFull Account and Data Deletion
+
+Last updated: 3 December 2026
+
+This page explains how to delete your PixFull account and data. PixFull is developed by Muhammed Emin Çağlar.
+
+## Delete from inside the app
+Open PixFull and sign in with the Play Games account whose record you want to delete. Open Settings and scroll to the "Account and Data" section at the bottom. Tap "Delete My Account", read the explanation and confirm. An internet connection is required. If the deletion cannot be verified, an error is shown and you can try again.
+
+## What is deleted and what stays
+The process targets the PixFull cloud save file of that Play Games player and the private PixFull data on this device: painting and unfinished round records, local profile, resources, reward and score records, imported artworks, settings and cache. When the deletion succeeds the game closes; any remaining local cleanup is checked again on the next start. To stop old data from being restored, sync for that player stays off on this installation and a local hashed identifier is kept.
+
+Your Google account, your Google Play Games profile, other games' data, Google Play payment records and your subscriptions are not deleted. If you have a subscription, cancel it separately in Google Play subscription settings. Copies you saved to the device gallery or sent to other apps stay separate. If you reinstall the app and sign in again, a new game record may be created.
+
+## If you cannot access the app
+Send your request to [ganzimidagames@gmail.com](mailto:ganzimidagames@gmail.com?subject=PixFull%20data%20deletion%20request) with the subject "PixFull data deletion request". State the game, your in-game user handle and what you want deleted. You can also ask for only part of your data to be deleted without deleting your account. Do not send passwords, identity documents or payment card details. Limited additional information may be requested to verify ownership. Sending an email is not an automatic deletion; the developer handles the request. To delete platform data you may also need to use the Google Play Games / Google account management tools.
+
+Separate account records from older versions, transaction records that must be kept by law, and service provider logs and backups are assessed according to the scope of the request and the applicable rules. Deletion in PixFull does not mean all of these are deleted immediately.
+
+## Retention periods
+When you delete from inside the app, the Play Games cloud save file and the PixFull data on the device are deleted during the process. Deletion requests sent by email are completed within 30 days at the latest. Support and deletion correspondence is kept for at most 1 year after the request is closed; if there is a dispute or a legal obligation, it may be kept for as long as needed. Google Play payment and subscription records, Google AdMob advertising data and Supabase connection logs are subject to those providers' own retention periods.
+
+Developer: Muhammed Emin Çağlar, Türkiye.
+Contact: [ganzimidagames@gmail.com](mailto:ganzimidagames@gmail.com).
