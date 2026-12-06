@@ -1,6 +1,6 @@
 # PixFull Account and Data Deletion
 
-Last updated: 4 December 2026
+Last updated: 6 December 2026
 
 This page explains how to delete your account and data in PixFull, a game developed by Muhammed Emin Çağlar. PixFull has no separate username or password; your account is the game record created when you sign in with Google Play Games.
 
@@ -14,7 +14,7 @@ If you have uninstalled the game or cannot open it, you can delete PixFull's clo
 If you cannot use the options above, or you want only part of your data deleted, send an email with the subject "PixFull data deletion request" to [ganzimidagames@gmail.com](mailto:ganzimidagames@gmail.com?subject=PixFull%20data%20deletion%20request). Include your in-game user name and what you want deleted. Do not send passwords, identity documents or card details. We review the request, delete any record of yours held in our own systems and confirm to you in writing. Because the developer cannot access a Play Games cloud save remotely, for that record we will point you to Option 1 or Option 2.
 
 ## What is deleted?
-When you delete inside the game: the PixFull cloud save in Play Games (coins, spells, rewards, Time Attack scores, daily reward and tutorial status) and all PixFull data on the device (painting progress, profile name and avatar, imported images, settings and cache).
+When you delete inside the game: the PixFull cloud save in Play Games (coins, spells, rewards, Time Attack scores, display name, daily reward and tutorial status) and all PixFull data on the device (painting progress, profile name and avatar, imported images, settings and cache).
 
 ## What is not deleted?
 Your Google account, your Google Play Games profile and other games' data. Your Google Play purchase records and subscriptions: if you have a subscription, cancel it separately in Google Play subscription settings, otherwise billing continues. Images you saved to your gallery or shared with other apps. To stop the deleted record from being restored, an irreversible hash of your player ID is kept only on that device.
