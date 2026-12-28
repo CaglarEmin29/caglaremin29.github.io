@@ -1,4 +1,4 @@
-# PixFull Data Deletion
+# PixFull Account and Data Deletion
 
 Last updated: 28 December 2026
 
@@ -12,13 +12,10 @@ Data deleted: coins, spells, rewards, Time Attack scores, display name, daily re
 ## Deleting the data on your device
 Uninstall the game or clear its application data in Android settings. Painting progress, profile name and avatar, imported images, settings and cache are removed.
 
-## Request by email
-For questions or requests, send an email with the subject "PixFull data deletion request" to [ganzimidagames@gmail.com](mailto:ganzimidagames@gmail.com?subject=PixFull%20data%20deletion%20request). Do not send passwords, identity documents or card details. We delete any record of yours held in our own systems and confirm to you in writing. As the developer we cannot access a Play Games cloud save remotely.
-
 ## What is not deleted?
 Your Google account, your Google Play Games profile and other games' data. Your Google Play purchase records and subscriptions: if you have a subscription, cancel it separately in Google Play subscription settings, otherwise billing continues. Images you saved to your gallery or shared with other apps.
 
 ## Retention periods
-Email requests are completed within 30 days at the latest. Support and deletion correspondence is kept for at most 1 year after the request is closed; if there is a dispute or a legal obligation, it may be kept for as long as needed. Google Play purchase records, Google AdMob advertising data and Supabase connection logs are subject to those providers' own retention periods.
+Google Play purchase records, Google AdMob advertising data and Supabase connection logs are subject to those providers' own retention periods.
 
 Developer: Muhammed Emin Çağlar, Türkiye. Contact: [ganzimidagames@gmail.com](mailto:ganzimidagames@gmail.com).
