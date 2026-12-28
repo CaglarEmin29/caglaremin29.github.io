@@ -7,6 +7,8 @@ This page explains how to delete your data in PixFull, a game developed by Muham
 ## Deleting the cloud save
 In the Google Play Games app open your profile, go to Settings, open "Delete Play Games account & data", and under "Delete individual game data" choose PixFull and delete it. This only deletes PixFull data and does not affect your Google account. If the game is installed on your device, uninstall it first; otherwise the game may write the save on the device to the cloud again.
 
+Data deleted: coins, spells, rewards, Time Attack scores, display name, daily reward and tutorial status.
+
 ## Deleting the data on your device
 Uninstall the game or clear its application data in Android settings. Painting progress, profile name and avatar, imported images, settings and cache are removed.
 
